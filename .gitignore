@@ -1,0 +1,4 @@
+# Mod plugins are the authors' work; keep them local. Drop copies here to rebuild.
+raw/*.esp
+.DS_Store
+__pycache__/
